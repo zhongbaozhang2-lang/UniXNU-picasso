@@ -1,0 +1,10 @@
+name: zz-mac15
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  t:
+    runs-on: macos-15
+    steps:
+      - run: sw_vers; uname -m
