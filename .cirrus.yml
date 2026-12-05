@@ -1,0 +1,9 @@
+task:
+  name: "macOS probe"
+  macos_instance:
+    image: ghcr.io/cirruslabs/macos-sonoma-xcode:latest
+  probe_script:
+    - sw_vers
+    - xcodebuild -version
+    - df -h /
+    - sysctl -n hw.ncpu hw.memsize
